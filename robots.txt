@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vladimir7767.github.io/sitemap.xml
