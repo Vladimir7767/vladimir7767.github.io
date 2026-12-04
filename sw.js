@@ -1,4 +1,4 @@
-const CACHE_NAME = 'imperia-hub-v3';
+const CACHE_NAME = 'imperia-hub-v4';
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
