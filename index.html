@@ -395,15 +395,16 @@ asia: { t: "Best Free Web Utilities Asia", s: "Fast online campaign calculators 
 };
 
 function setLang(lang, e) {
-document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-if(e && e.target) {
-e.target.classList.add('active');
-}
-document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
-document.getElementById('sec-' + lang).classList.add('active');
-document.getElementById('mainTitle').innerText = translations[lang].t;
-document.getElementById('mainSub').innerText = translations[lang].s;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  if(e && e.target) {
+    e.target.classList.add('active');
+  }
+  document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
+  document.getElementById('sec-' + lang).classList.add('active');
+  document.getElementById('mainTitle').innerText = translations[lang].t;
+  document.getElementById('mainSub').innerText = translations[lang].s;
   updatePwaBannerLang(lang);
+  updateFooterLang(lang);
   const sInput = document.getElementById('hub-search-input');
   if (sInput) { sInput.value = ''; sInput.placeholder = searchPlaceholders[lang] || searchPlaceholders.en; filterHubCards(); }
 }
@@ -545,20 +546,29 @@ function showAdsClick(e, href) {
     });
   }
 
-  const hubSearchEl = document.getElementById('hub-search-input');
-  if (hubSearchEl) {
-    hubSearchEl.addEventListener('input', filterHubCards);
-    hubSearchEl.addEventListener('keyup', filterHubCards);
-  }
-</script>
-<footer style="max-width:1100px;margin:40px auto 20px;padding:24px;background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;color:#475569;font-size:13px;line-height:1.6;">
+const footerTranslations = {
+  ru: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">О платформе IMPERIA Hub — 43+ бесплатных онлайн-калькуляторов и инженерных аудиторов</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> — это независимая мультиязычная библиотека из более чем 46 специализированных веб-инструментов для СНГ, США, Латинской Америки, Европы и Азии в сферах личных финансов, ипотеки, солнечной энергетики, криптографии, IT-разработки, сомнологии, здоровья и психометрии.</p><p style="margin-bottom:0;">Все расчёты выполняются <strong>100% локально в браузере пользователя</strong> на чистом JavaScript: платформа не требует регистрации, не собирает персональные данные и позволяет бесплатно экспортировать графики в Excel (CSV) и печатать готовые отчёты в PDF.</p>`,
+  en: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">About IMPERIA Hub — 43+ Free Online Calculators &amp; Engineering Auditors</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> is an independent multi-language library of 46+ specialized web utilities for the US, LATAM, Europe, APAC, and CIS across personal finance, mortgage amortization, solar energy, cryptography, software engineering, sleep science, health, and psychometrics.</p><p style="margin-bottom:0;">All computations execute <strong>100% locally in your browser</strong> in pure JavaScript: zero sign-ups, zero personal data tracking, and instant export to Excel (CSV) and printable PDF reports.</p>`,
+  es: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">Sobre IMPERIA Hub — Más de 43+ Calculadoras y Auditores Financieros Gratuitos</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> es una biblioteca multilingüe independiente con más de 46 herramientas web especializadas para América Latina, EE. UU., Europa, Asia y CEI en finanzas personales, hipotecas, energía solar, criptografía, desarrollo IT, salud y psicometría.</p><p style="margin-bottom:0;">Todos los cálculos se ejecutan <strong>100% de forma local en tu navegador</strong>: sin registros, sin recopilación de datos personales y con exportación directa a Excel (CSV) y PDF.</p>`,
+  de: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">Über IMPERIA Hub — Über 43+ Kostenlose Online-Rechner &amp; Finanz-Auditoren</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> ist eine unabhängige mehrsprachige Plattform mit über 46 spezialisierten Web-Tools für DACH, USA, Lateinamerika, Asien und GUS in den Bereichen Finanzen, Baufinanzierung, Photovoltaik, Kryptografie, IT, Gesundheit und Psychometrie.</p><p style="margin-bottom:0;">Alle Berechnungen laufen <strong>100% lokal in Ihrem Browser</strong>: ohne Registrierung, ohne Datenspeicherung und mit direktem Excel- (CSV) und PDF-Export.</p>`,
+  asia: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">About IMPERIA Hub — 43+ Free APAC Online Calculators &amp; Engineering Auditors</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> is an independent multi-language directory of 46+ specialized web tools for APAC, the US, Europe, LATAM, and CIS covering personal finance, mortgage prepayment, solar ROI, cryptography, IT, sleep science, and psychometrics.</p><p style="margin-bottom:0;">Every calculation runs <strong>100% locally in your browser</strong> in pure JavaScript: zero sign-ups, zero tracking, and one-click Excel (CSV) and PDF export.</p>`
+};
+
+function updateFooterLang(lang) {
+  const fEl = document.getElementById('hub-footer');
+  if (fEl) fEl.innerHTML = footerTranslations[lang] || footerTranslations.ru;
+}
+
+const hubSearchEl = document.getElementById('hub-search-input');
+if (hubSearchEl) {
+  hubSearchEl.addEventListener('input', filterHubCards);
+  hubSearchEl.addEventListener('keyup', filterHubCards);
+}
+</script> 
+<footer id="hub-footer" style="max-width:1100px;margin:40px auto 20px;padding:24px;background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;color:#475569;font-size:13px;line-height:1.6;">
   <h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">О платформе IMPERIA Hub — это бесплатные онлайн-калькуляторы и инженерные аудиторы</h2>
-  <p style="margin-bottom:10px;">
-    <strong>IMPERIA Hub</strong> — это независимая мультиязычная библиотека из специализированных веб-инструментов для СНГ, США, Латинской Америки, Европы и Азии в сферах личных финансов, ипотеки, солнечной энергетики, криптографии, IT-разработки, сомнологии, здоровья и психометрии.
-  </p>
-  <p style="margin-bottom:0;">
-    Все расчёты выполняются <strong>100% локально в браузере пользователя</strong> на чистом JavaScript: платформа не требует регистрации, не собирает персональные данные и позволяет бесплатно экспортировать графики в Excel (CSV) и печатать готовые отчёты в PDF.
-  </p>
+  <p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> — это независимая мультиязычная библиотека из специализированных веб-инструментов для СНГ, США, Латинской Америки, Европы и Азии в сферах личных финансов, ипотеки, солнечной энергетики, криптографии, IT-разработки, сомнологии, здоровья и психометрии.</p>
+  <p style="margin-bottom:0;">Все расчёты выполняются <strong>100% локально в браузере пользователя</strong> на чистом JavaScript: платформа не требует регистрации, не собирает персональные данные и позволяет бесплатно экспортировать графики в Excel (CSV) и печатать готовые отчёты в PDF.</p>
 </footer>
 </body>
 </html>
