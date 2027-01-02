@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>IMPERIA Hub — 50+ Free Engineering, Finance, Health &amp; AI Calculators (US)</title>
+<meta name="description" content="Free collection of 50+ open-math engineering, personal finance, solar energy, health, and local LLM calculators with Excel (CSV) and PDF export—100% browser-based, zero sign-ups.">
+<script>
+(function() {
+  const base = window.location.origin;
+  const tags = [
+    { rel: 'canonical', href: base + '/en/' },
+    { rel: 'alternate', hreflang: 'ru', href: base + '/' },
+    { rel: 'alternate', hreflang: 'en-US', href: base + '/en/' },
+    { rel: 'alternate', hreflang: 'es', href: base + '/es/' },
+    { rel: 'alternate', hreflang: 'de', href: base + '/de/' },
+    { rel: 'alternate', hreflang: 'en', href: base + '/asia/' },
+    { rel: 'alternate', hreflang: 'x-default', href: base + '/' }
+  ];
+  tags.forEach(t => {
+    const l = document.createElement('link');
+    l.rel = t.rel;
+    if (t.hreflang) l.hreflang = t.hreflang;
+    l.href = t.href;
+    document.head.appendChild(l);
+  });
+})();
+</script>
+<style>
+:root {
+  --primary: #0284c7;
+  --primary-hover: #0369a1;
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --slate: #334155;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+body { background: var(--bg); color: var(--text); padding: 20px 16px 40px; }
+.container { max-width: 1120px; margin: 0 auto; }
+header { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 24px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.04); text-align: center; }
+.lang-bar { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.lang-link { padding: 6px 14px; border-radius: 8px; font-size: 12px; font-weight: 700; text-decoration: none; border: 1px solid var(--border); background: #f8fafc; color: var(--slate); transition: all 0.2s; }
+.lang-link:hover { background: #e2e8f0; color: var(--text); }
+.lang-link.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 6px; color: var(--text); }
+.subtitle { font-size: 14px; color: var(--text-muted); max-width: 680px; margin: 0 auto 18px; line-height: 1.45; }
+.search-wrap { max-width: 520px; margin: 0 auto; }
+.search-input { width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 12px; font-size: 14px; background: #f8fafc; color: var(--text); transition: all 0.2s; }
+.search-input:focus { background: #fff; border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(2,132,199,0.12); }
+.category-title { font-size: 17px; font-weight: 800; color: var(--text); margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border); letter-spacing: -0.01em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; }
+.card { display: block; background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-decoration: none; transition: all 0.2s; box-shadow: 0 1px 3px rgba(0,0,0,0.03); }
+.card:hover { transform: translateY(-2px); border-color: var(--primary); box-shadow: 0 8px 16px -4px rgba(2,132,199,0.12); }
+.card h4 { font-size: 15px; font-weight: 700; color: var(--primary); margin-bottom: 6px; line-height: 1.3; }
+.card p { font-size: 13px; color: var(--text-muted); line-height: 1.45; }
+footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <nav class="lang-bar" aria-label="Region and Language">
+      <a href="/" class="lang-link">🇷🇺 RU (CIS)</a>
+      <a href="/en/" class="lang-link active">🇺🇸 EN (USA)</a>
+      <a href="/es/" class="lang-link">🇪🇸 ES (LATAM)</a>
+      <a href="/de/" class="lang-link">🇩🇪 DE (DACH)</a>
+      <a href="/asia/" class="lang-link">🌏 ASIA (APAC)</a>
+    </nav>
+    <h1>IMPERIA Hub — 50+ Professional Calculators</h1>
+    <div class="subtitle">Open-math engineering, personal finance, health, and local AI auditors. 100% browser-based computation, zero sign-ups or tracking, with Excel (CSV) and PDF export.</div>
+    <div class="search-wrap">
+      <input type="text" id="hub-search" class="search-input" placeholder="🔍 Search 50+ tools (e.g., loan, LLM VRAM, hydration, cloud egress, solar)..." oninput="filterCards()">
+    </div>
+  </header>
+
+  <main id="catalog-root">
+<div class="category-title">📊 Business & Finance</div>
+<div class="grid">
+<a href="/roi-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>ROI Calculator</h4><p>Calculate return on investment for marketing campaigns.</p></a>
+<a href="/currency-converter-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Currency Converter</h4><p>Instant money exchange rate calculation via cross rates.</p></a>
+<a href="/credit-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Loan Calculator</h4><p>Calculate monthly loan EMIs, interest, and repayments.</p></a>
+<a href="/discount-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Discount Calculator</h4><p>Find the final reduced price and your net money savings.</p></a>
+<a href="/percent-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Percentage Calculator</h4><p>Quickly find percentage value or add percent to number.</p></a>
+<a href="/tip-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Tip Calculator</h4><p>Quickly calculate tips and split the bill among friends.</p></a>
+<a href="/inflation-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Inflation Calculator</h4><p>Multi-currency calculation of money depreciation and buying power.</p></a>
+<a href="/compound-interest-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Compound Interest Calculator</h4><p>Multi-currency simulation of investment growth with capitalization and contributions.</p></a>
+<a href="/crypto-staking-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Crypto Staking Calculator</h4><p>Advanced simulator for Bitcoin and 15 top tokens. Calculate compound interest, future price trends, and capital gains tax instantly.</p></a>
+<a href="/universal-ai-cost-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>All-in-One AI Cost Calculator</h4><p>Interactive estimator for neural network overhead. Calculate API token fees for GPT-4o/Claude, GPU payback periods, and ROI.</p></a>
+<a href="/ai-training-cost-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>AI Training & Fine-Tuning Calculator</h4><p>Professional compute budget simulator for LLM optimization. Estimate LoRA/QLoRA efficiency and cloud GPU cluster overhead.</p></a>
+<a href="/cloud-api-to-local-llm-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Cloud API to Local LLM Calculator</h4><p>Estimate total cost of ownership for self-hosted private hardware. Calculate CAPEX, cooling taxes, and server ROI.</p></a>
+<a href="/loan-early-payoff-arbitrage-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Mortgage & Loan Early Payoff Auditor</h4><p>Institutional payoff simulator: term vs. recast battle, bi-weekly payment hack, HYSA investment arbitrage, refinance break-even, Excel (CSV) and PDF export.</p></a>
+<a href="/solar-roi-battery-night-tariff-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Solar ROI, LiFePO4 Battery & TOU Rate Auditor</h4><p>Engineering solar calculator: payback period with rate inflation, Peak/Off-Peak battery arbitrage, Summer/Winter output, outage backup, Excel (CSV) and PDF.</p></a>
+<a href="/cloud-vs-vps-egress-tco-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Cloud vs. VPS Egress & Serverless TCO Auditor</h4><p>1–5 year FinOps infrastructure calculator: custom rates, hidden Egress & NAT Gateway tax, 5x/10x traffic spike stress test, DevOps hours, CSV & PDF.</p></a>
+<a href="/local-llm-vram-kv-cache-speed-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Local LLM VRAM, KV-Cache & Inference Speed Auditor</h4><p>Engineering VRAM calculator: GGUF/EXL2 weights, GQA context KV-Cache, MoE tokens/sec, Ollama/llama.cpp CLI flags, CSV & PDF.</p></a>
+</div>
+<div class="category-title">🌐 Marketing & SEO</div>
+<div class="grid">
+<a href="/utm-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>UTM Link Builder</h4><p>Create tracked campaign URLs for web traffic analytics.</p></a>
+<a href="/seo-keyword-density-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Keyword Density Checker</h4><p>Analyze text word repetitions and optimal SEO frequency.</p></a>
+<a href="/qr-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>QR Code Generator</h4><p>Create permanent static QR codes for links and text.</p></a>
+<a href="/schema-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Schema.org Generator</h4><p>Interactive JSON-LD structured data builder with live client-side validation.</p></a>
+<a href="/seo-semantic-weight-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>TF-IDF Semantic Analyzer</h4><p>Professional text density and LSI keyword tracker. Calculate AI content footprint and Google SpamBrain filters risk.</p></a>
+<a href="/core-web-vitals-leak-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Core Web Vitals Conversion Leak Calculator</h4><p>Analyze how slow page speed kills your revenue. Estimate PPC ad budget burn, traffic bounce rates, and conversion loss.</p></a>
+<a href="/seo-keyword-density-spambrain-detector-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>SpamBrain Detector &amp; Density Engine</h4><p>Enterprise keyword optimization &amp; Zipf's Law audit matrix. Compute TF-IDF keyword density and simulate Google SpamBrain AI filter risks.</p></a>
+<a href="/crawl-budget-indexation-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Crawl Budget &amp; Index Bloat Auditor</h4><p>Enterprise Googlebot throughput simulator. Calculate indexation bloat, TTFB server latency, WRS JavaScript rendering penalties, and recrawl cycles.</p></a>
+<a href="/geo-ai-citation-auditor-snippet-builder-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>GEO Citation Auditor &amp; Snippet Builder</h4><p>Audit content readiness for Google AI Overviews, ChatGPT Search, and Perplexity, calculate LLM tokens, and generate AI-ready answer blocks.</p></a>
+<a href="/backlink-toxicity-link-velocity-disavow-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Backlink Toxicity &amp; Link Velocity Auditor</h4><p>Enterprise Off-Page SEO: safe link pace, anchor classifier, equity loss simulator, 30-day link brief &amp; 1-click Google disavow.txt builder.</p></a>
+</div>
+<div class="category-title">📝 Text & Randomizers</div>
+<div class="grid">
+<a href="/text-tools-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Text Case Converter</h4><p>Change text case register to upper, lower, or sentence.</p></a>
+<a href="/password-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Password Generator</h4><p>Create secure, complex random passwords instantly.</p></a>
+<a href="/random-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Random Number Generator</h4><p>Generate single or multiple random numbers in range.</p></a>
+<a href="/list-randomizer-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>List Randomizer</h4><p>Shuffle text lines or pick a lucky giveaway winner.</p></a>
+<a href="/nickname-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Nickname Generator</h4><p>Create cool gaming names and custom gamer tags.</p></a>
+<a href="/date-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Date Calculator</h4><p>Count precise number of days between custom dates.</p></a>
+<a href="/life-hour-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Value of Your Hour</h4><p>Analyze the real economic worth of your personal time. Discover your true wage by factoring in hidden routines.</p></a>
+<a href="/ai-watermark-cleaner-entropy-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>AI Detector &amp; Watermark Cleaner</h4><p>Client-side Unicode forensics (U+200B), sentence burstiness analysis, and 1-click text sanitization to strip hidden LLM fingerprints.</p></a>
+<a href="/ai-prompt-pii-scrubber-rehydrator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>AI Prompt PII Scrubber &amp; Rehydrator</h4><p>Client-side Zero-Trust DLP sanitizer for SSNs, API keys, and cards before ChatGPT/Claude. Prompt injection guard, PDF certificate &amp; 1-click reply rehydration.</p></a>
+<a href="/csprng-secret-key-entropy-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>CSPRNG Secret, API-Key & Shannon Entropy Auditor</h4><p>Hardware Web Crypto generator for passwords, Diceware passphrases, API/Hex/.env secrets, Shannon entropy auditing, and 2-of-2 XOR Split-Key.</p></a>
+</div>
+<div class="category-title">🍏 Health & Fitness</div>
+<div class="grid">
+<a href="/calories-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calories & BMI Calculator</h4><p>Calculate body mass index and daily calorie needs.</p></a>
+<a href="/ideal-weight-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Ideal Weight Calculator</h4><p>Find your perfect weight using Lorentz and Broca formulas.</p></a>
+<a href="/breath-hold-test-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Breath-Hold Test</h4><p>Check your lung capacity and endurance using Stange prompter online.</p></a>
+<a href="/bmr-tdee-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>BMR & TDEE Calculator</h4><p>Calculate basal metabolic rate and daily energy expenditure for your goals.</p></a>
+<a href="/life-expectancy-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Life Expectancy Calculator</h4><p>Analyze daily habits, stress levels, and biology to predict your lifespan timeline.</p></a>
+<a href="/training-volume-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Volume Analyzer</h4><p>Calculate personalized MEV/MRV volume indexes to protect your CNS and maximize muscle growth.</p></a>
+<a href="/advanced-macronutrient-somatotype-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Advanced Macronutrient Somatotype Calculator</h4><p>Custom imperial macro split based on genetic body types. Open calculation engine for full tracking of anabolic shifts.</p></a>
+<a href="/glycemic-load-insulin-matrix-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Glycemic Load &amp; Insulin Response</h4><p>Advanced metabolic audit of carbohydrate shifts. Calculate Net Carbs, clinical HOMA-IR metrics, and precise lipolysis blockade retention windows.</p></a>
+<a href="/caffeine-half-life-adenosine-matrix-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Caffeine Kinetics &amp; Adenosine</h4><p>Clinical pharmacokinetics simulator mapping stimulant half-life. Calculate liver CYP1A2 clearance, receptor tolerance, and exact CNS crash horizons.</p></a>
+<a href="/circadian-sleep-melatonin-cycle-matrix-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Circadian Sleep & Melatonin Matrix</h4><p>Clinical 90-minute ultradian sleep cycle auditor. Computes Dim Light Melatonin Onset (DLMO), caffeine curfew, SWS/REM architecture, social jetlag, and 24h protocol.</p></a>
+<a href="/adaptive-calorie-deficit-plateau-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Adaptive Calorie Deficit & Plateau Auditor</h4><p>Science-based weight loss planner: goal date with metabolic adaptation, zigzag calorie cycling, US Navy lean mass & macros, diet breaks, CSV & PDF.</p></a>
+<a href="/hydration-sweat-loss-electrolyte-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Hydration, Sweat Loss & Electrolyte Auditor</h4><p>Clinical ACSM hydration planner (fl oz & cups): sweat & sodium replacement, DIY isotonic drink recipe, 3-phase workout split, CSV & PDF.</p></a>
+</div>
+<div class="category-title">🧠 Psychology, Time & Digital Detox</div>
+<div class="grid">
+<a href="/doomscrolling-cost-lost-books-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Doomscrolling Cost & Lost Books Simulator</h4><p>Behavioral and financial screen-time auditor. Calculates waking years lost, unread books, scroll miles, context-switching focus tax, and 30-day PDF detox contract.</p></a>
+<a href="/burnout-index-real-hourly-wage-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Burnout Index & Real Hourly Wage Auditor</h4><p>Psychometric and financial work auditor: true hourly pay after commute and evening pings, Maslach (MBI-3D) score, unpaid work months, and PDF boundary protocol.</p></a>
+</div>
+</div>
+  </main>
+
+  <footer>
+    <div><strong>IMPERIA Hub</strong> — Independent open-math library of 50+ free computational tools.</div>
+    <div>All calculations run 100% locally in your browser • <a href="https://github.com/vladimir7767" target="_blank">Project GitHub</a></div>
+  </footer>
+</div>
+
+<script>
+function showAdsClick(e, href) {
+  return true;
+}
+
+function filterCards() {
+  const q = (document.getElementById('hub-search').value || '').toLowerCase().trim();
+  const grids = document.querySelectorAll('#catalog-root .grid');
+  grids.forEach(grid => {
+    let visibleCount = 0;
+    const cards = grid.querySelectorAll('.card');
+    cards.forEach(card => {
+      const txt = card.innerText.toLowerCase();
+      const match = !q || txt.includes(q);
+      card.style.display = match ? 'block' : 'none';
+      if (match) visibleCount++;
+    });
+    const prevTitle = grid.previousElementSibling;
+    if (prevTitle && prevTitle.classList.contains('category-title')) {
+      prevTitle.style.display = visibleCount > 0 ? 'block' : 'none';
+    }
+    grid.style.display = visibleCount > 0 ? 'grid' : 'none';
+  });
+}
+</script>
+</body>
+</html>
