@@ -1,67 +1,85 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>IMPERIA Web Tools Hub — Free Online Calculators</title>
-<meta name="description" content="Multi-language catalog of free online tools, financial calculators, SEO analyzers, and text helpers. No registration required.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>IMPERIA Hub — 50+ Бесплатных Профессиональных Калькуляторов и Аудиторов (RU)</title>
+<meta name="description" content="Бесплатная коллекция из 50+ точных инженерных, финансовых, медицинских и AI-калькуляторов с открытой математикой, экспортом в Excel (CSV) и PDF без регистрации.">
+<script>
+(function() {
+  const base = window.location.origin;
+  const tags = [
+    { rel: 'canonical', href: base + '/' },
+    { rel: 'alternate', hreflang: 'ru', href: base + '/' },
+    { rel: 'alternate', hreflang: 'en-US', href: base + '/en/' },
+    { rel: 'alternate', hreflang: 'es', href: base + '/es/' },
+    { rel: 'alternate', hreflang: 'de', href: base + '/de/' },
+    { rel: 'alternate', hreflang: 'en', href: base + '/asia/' },
+    { rel: 'alternate', hreflang: 'x-default', href: base + '/' }
+  ];
+  tags.forEach(t => {
+    const l = document.createElement('link');
+    l.rel = t.rel;
+    if (t.hreflang) l.hreflang = t.hreflang;
+    l.href = t.href;
+    document.head.appendChild(l);
+  });
+})();
+</script>
+
 <style>
-body{font-family:'Segoe UI',sans-serif;background:#f4f6f9;margin:0;padding:0;color:#1e293b}
-.header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,0.05);padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:15px}
-.logo{font-size:20px;font-weight:bold;color:#0284c7;display:flex;align-items:center;gap:8px}
-.lang-box{display:flex;gap:8px}
-.lang-btn{padding:6px 12px;border:1px solid #cbd5e1;background:#fff;border-radius:6px;cursor:pointer;font-weight:600;font-size:13px;transition:0.2s}
-.lang-btn:hover,.lang-btn.active{background:#0284c7;color:#fff;border-color:#0284c7}
-.container{max-width:1000px;margin:30px auto;padding:0 20px;text-align:center}
-h1{font-size:28px;margin-bottom:10px;color:#0f172a}
-.sub-title{color:#64748b;font-size:15px;margin-bottom:30px}
-.lang-section{display:none}
-.lang-section.active{display:block}
-.category-title{text-align:left;font-size:18px;font-weight:bold;margin:25px 0 15px 0;color:#334155;border-left:4px solid #0284c7;padding-left:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px;margin-bottom:30px}
-.card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.03);text-align:left;transition:0.3s;text-decoration:none;color:inherit;border:1px solid #e2e8f0;display:flex;flex-direction:column;justify-content:space-between}
-.card:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(2,132,199,0.1);border-color:#bae6fd}
-.card h4{margin:0 0 8px 0;font-size:15px;color:#0f172a}
-.card p{margin:0;font-size:12px;color:#64748b;line-height:1.4}
-.ad-banner{display:none;margin:20px auto;min-height:90px;text-align:center;max-width:728px}
-.footer{margin-top:40px;padding:20px;font-size:12px;color:#94a3b8;text-align:center;border-top:1px solid #e2e8f0}
+:root {
+  --primary: #0284c7;
+  --primary-hover: #0369a1;
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --slate: #334155;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+body { background: var(--bg); color: var(--text); padding: 20px 16px 40px; }
+.container { max-width: 1120px; margin: 0 auto; }
+header { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 24px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.04); text-align: center; }
+.lang-bar { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+.lang-link { padding: 6px 14px; border-radius: 8px; font-size: 12px; font-weight: 700; text-decoration: none; border: 1px solid var(--border); background: #f8fafc; color: var(--slate); transition: all 0.2s; }
+.lang-link:hover { background: #e2e8f0; color: var(--text); }
+.lang-link.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 6px; color: var(--text); }
+.subtitle { font-size: 14px; color: var(--text-muted); max-width: 680px; margin: 0 auto 18px; line-height: 1.45; }
+.search-wrap { max-width: 520px; margin: 0 auto; }
+.search-input { width: 100%; padding: 12px 16px; border: 1px solid var(--border); border-radius: 12px; font-size: 14px; background: #f8fafc; color: var(--text); transition: all 0.2s; }
+.search-input:focus { background: #fff; border-color: var(--primary); outline: none; box-shadow: 0 0 0 3px rgba(2,132,199,0.12); }
+.category-title { font-size: 17px; font-weight: 800; color: var(--text); margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--border); letter-spacing: -0.01em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; }
+.card { display: block; background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px; text-decoration: none; transition: all 0.2s; box-shadow: 0 1px 3px rgba(0,0,0,0.03); }
+.card:hover { transform: translateY(-2px); border-color: var(--primary); box-shadow: 0 8px 16px -4px rgba(2,132,199,0.12); }
+.card h4 { font-size: 15px; font-weight: 700; color: var(--primary); margin-bottom: 6px; line-height: 1.3; }
+.card p { font-size: 13px; color: var(--text-muted); line-height: 1.45; }
+footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); text-align: center; font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
 </style>
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0284c7">
 </head>
 <body>
-
-<div class="header">
-<div class="logo">🎯 IMPERIA Tools Hub</div>
-<div class="lang-box">
-<button class="lang-btn active" onclick="setLang('ru', event)">RU</button>
-<button class="lang-btn" onclick="setLang('en', event)">EN</button>
-<button class="lang-btn" onclick="setLang('es', event)">ES</button>
-<button class="lang-btn" onclick="setLang('de', event)">DE</button>
-<button class="lang-btn" onclick="setLang('asia', event)">ASIA</button>
-</div>
-</div>
-
 <div class="container">
-<h1 id="mainTitle">Бесплатные онлайн-инструменты</h1>
-<p class="sub-title" id="mainSub">Быстрые веб-калькуляторы и утилиты на каждый день без регистрации. Все вычисления приватны.</p>
-<div id="pwa-install-banner" style="background:#eff6ff; border:1px solid #bfdbfe; border-radius:12px; padding:12px 16px; margin:16px auto; max-width:600px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
-  <div style="display:flex; align-items:center; gap:10px; text-align:left;">
-    <img src="/icon.png" alt="App Icon" style="width:36px; height:36px; border-radius:8px;">
-    <div>
-      <div id="pwa-title" style="font-size:13px; font-weight:700; color:#0f172a;">Установите IMPERIA Hub на смартфон</div>
-      <div id="pwa-desc" style="font-size:11px; color:#64748b;">Все калькуляторы в 1 клик и работа без интернета</div>
+  <header>
+    <nav class="lang-bar" aria-label="Выбор региона и языка">
+      <a href="/" class="lang-link active">🇷🇺 RU (СНГ)</a>
+      <a href="/en/" class="lang-link">🇺🇸 EN (USA)</a>
+      <a href="/es/" class="lang-link">🇪🇸 ES (LATAM)</a>
+      <a href="/de/" class="lang-link">🇩🇪 DE (DACH)</a>
+      <a href="/asia/" class="lang-link">🌏 ASIA (APAC)</a>
+    </nav>
+    <h1>IMPERIA Hub — Профессиональные Калькуляторы</h1>
+    <div class="subtitle">Открытые инженерные, финансовые, медицинские и AI-аудиторы. 100% вычислений в браузере, без регистрации и слежки, с выгрузкой в Excel (CSV) и PDF.</div>
+    <div class="search-wrap">
+      <input type="text" id="hub-search" class="search-input" placeholder="🔍 Быстрый поиск среди 50+ инструментов (например: кредит, LLM, вода, облако, налог)..." oninput="filterCards()">
     </div>
-  </div>
-  <button id="pwa-install-btn" onclick="triggerPwaInstall()" style="background:#0284c7; color:#fff; border:none; border-radius:8px; padding:8px 14px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap;">📲 Скачать приложение</button>
-</div>
-<div style="max-width:600px; margin:16px auto 24px auto;">
-  <input type="text" id="hub-search-input" oninput="filterHubCards()" placeholder="🔍 Быстрый поиск по калькуляторам (например: ИИ, кредит, SEO, кофе)..." style="width:100%; padding:12px 16px; border:1px solid #cbd5e1; border-radius:12px; font-size:14px; background:#ffffff; color:#0f172a; box-shadow:0 2px 4px rgba(0,0,0,0.03); outline:none;">
-</div>
+  </header>
 
-<div id="ads" class="ad-banner"><div id="container-e8c895e6c70ade8e4ef4a72354f42e97"></div></div>
-
-<!-- СЕГМЕНТ RU (СНГ) -->
-<div id="sec-ru" class="lang-section active">
+  <main id="catalog-root">
+    
 <div class="category-title">📊 Бизнес и Финансы</div>
 <div class="grid">
 <a href="/roi-calculator/" class="card" onclick="showAdsClick(event, this.href)"><h4>Калькулятор ROI</h4><p>Расчет окупаемости ваших инвестиций и рекламы.</p></a>
@@ -128,467 +146,39 @@ h1{font-size:28px;margin-bottom:10px;color:#0f172a}
 <a href="/burnout-index-real-hourly-wage-calculator/" class="card" onclick="showAdsClick(event, this.href)"><h4>Индекс Выгорания и Реальная Ставка Часа</h4><p>Психометрический и финансовый аудитор работы: реальная ставка с учётом дороги и чатов, шкала Маслач (MBI-3D), бесплатные месяцы работы и PDF-протокол.</p></a>
 </div>
 </div>
-<!-- СЕГМЕНТ EN (USA/TIER-1) -->
-<div id="sec-en" class="lang-section">
-<div class="category-title">📊 Business & Finance</div>
-<div class="grid">
-<a href="/roi-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>ROI Calculator</h4><p>Calculate return on investment for marketing campaigns.</p></a>
-<a href="/currency-converter-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Currency Converter</h4><p>Instant money exchange rate calculation via cross rates.</p></a>
-<a href="/credit-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Loan Calculator</h4><p>Calculate monthly loan EMIs, interest, and repayments.</p></a>
-<a href="/discount-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Discount Calculator</h4><p>Find the final reduced price and your net money savings.</p></a>
-<a href="/percent-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Percentage Calculator</h4><p>Quickly find percentage value or add percent to number.</p></a>
-<a href="/tip-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Tip Calculator</h4><p>Quickly calculate tips and split the bill among friends.</p></a>
-<a href="/inflation-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Inflation Calculator</h4><p>Multi-currency calculation of money depreciation and buying power.</p></a>
-<a href="/compound-interest-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Compound Interest Calculator</h4><p>Multi-currency simulation of investment growth with capitalization and contributions.</p></a>
-<a href="/crypto-staking-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Crypto Staking Calculator</h4><p>Advanced simulator for Bitcoin and 15 top tokens. Calculate compound interest, future price trends, and capital gains tax instantly.</p></a>
-<a href="/universal-ai-cost-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>All-in-One AI Cost Calculator</h4><p>Interactive estimator for neural network overhead. Calculate API token fees for GPT-4o/Claude, GPU payback periods, and ROI.</p></a>
-<a href="/ai-training-cost-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>AI Training & Fine-Tuning Calculator</h4><p>Professional compute budget simulator for LLM optimization. Estimate LoRA/QLoRA efficiency and cloud GPU cluster overhead.</p></a>
-<a href="/cloud-api-to-local-llm-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Cloud API to Local LLM Calculator</h4><p>Estimate total cost of ownership for self-hosted private hardware. Calculate CAPEX, cooling taxes, and server ROI.</p></a>
-<a href="/loan-early-payoff-arbitrage-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Mortgage & Loan Early Payoff Auditor</h4><p>Institutional payoff simulator: term vs. recast battle, bi-weekly payment hack, HYSA investment arbitrage, refinance break-even, Excel (CSV) and PDF export.</p></a>
-<a href="/solar-roi-battery-night-tariff-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Solar ROI, LiFePO4 Battery & TOU Rate Auditor</h4><p>Engineering solar calculator: payback period with rate inflation, Peak/Off-Peak battery arbitrage, Summer/Winter output, outage backup, Excel (CSV) and PDF.</p></a>
-<a href="/cloud-vs-vps-egress-tco-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Cloud vs. VPS Egress & Serverless TCO Auditor</h4><p>1–5 year FinOps infrastructure calculator: custom rates, hidden Egress & NAT Gateway tax, 5x/10x traffic spike stress test, DevOps hours, CSV & PDF.</p></a>
-<a href="/local-llm-vram-kv-cache-speed-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Local LLM VRAM, KV-Cache & Inference Speed Auditor</h4><p>Engineering VRAM calculator: GGUF/EXL2 weights, GQA context KV-Cache, MoE tokens/sec, Ollama/llama.cpp CLI flags, CSV & PDF.</p></a>
-</div>
-<div class="category-title">🌐 Marketing & SEO</div>
-<div class="grid">
-<a href="/utm-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>UTM Link Builder</h4><p>Create tracked campaign URLs for web traffic analytics.</p></a>
-<a href="/seo-keyword-density-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Keyword Density Checker</h4><p>Analyze text word repetitions and optimal SEO frequency.</p></a>
-<a href="/qr-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>QR Code Generator</h4><p>Create permanent static QR codes for links and text.</p></a>
-<a href="/schema-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Schema.org Generator</h4><p>Interactive JSON-LD structured data builder with live client-side validation.</p></a>
-<a href="/seo-semantic-weight-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>TF-IDF Semantic Analyzer</h4><p>Professional text density and LSI keyword tracker. Calculate AI content footprint and Google SpamBrain filters risk.</p></a>
-<a href="/core-web-vitals-leak-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Core Web Vitals Conversion Leak Calculator</h4><p>Analyze how slow page speed kills your revenue. Estimate PPC ad budget burn, traffic bounce rates, and conversion loss.</p></a>
-<a href="/seo-keyword-density-spambrain-detector-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>SpamBrain Detector &amp; Density Engine</h4><p>Enterprise keyword optimization &amp; Zipf's Law audit matrix. Compute TF-IDF keyword density and simulate Google SpamBrain AI filter risks.</p></a>
-<a href="/crawl-budget-indexation-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Crawl Budget &amp; Index Bloat Auditor</h4><p>Enterprise Googlebot throughput simulator. Calculate indexation bloat, TTFB server latency, WRS JavaScript rendering penalties, and recrawl cycles.</p></a>
-<a href="/geo-ai-citation-auditor-snippet-builder-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>GEO Citation Auditor &amp; Snippet Builder</h4><p>Audit content readiness for Google AI Overviews, ChatGPT Search, and Perplexity, calculate LLM tokens, and generate AI-ready answer blocks.</p></a>
-<a href="/backlink-toxicity-link-velocity-disavow-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Backlink Toxicity &amp; Link Velocity Auditor</h4><p>Enterprise Off-Page SEO: safe link pace, anchor classifier, equity loss simulator, 30-day link brief &amp; 1-click Google disavow.txt builder.</p></a>
-</div>
-<div class="category-title">📝 Text & Randomizers</div>
-<div class="grid">
-<a href="/text-tools-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Text Case Converter</h4><p>Change text case register to upper, lower, or sentence.</p></a>
-<a href="/password-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Password Generator</h4><p>Create secure, complex random passwords instantly.</p></a>
-<a href="/random-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Random Number Generator</h4><p>Generate single or multiple random numbers in range.</p></a>
-<a href="/list-randomizer-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>List Randomizer</h4><p>Shuffle text lines or pick a lucky giveaway winner.</p></a>
-<a href="/nickname-generator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Nickname Generator</h4><p>Create cool gaming names and custom gamer tags.</p></a>
-<a href="/date-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Date Calculator</h4><p>Count precise number of days between custom dates.</p></a>
-<a href="/life-hour-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Value of Your Hour</h4><p>Analyze the real economic worth of your personal time. Discover your true wage by factoring in hidden routines.</p></a>
-<a href="/ai-watermark-cleaner-entropy-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>AI Detector &amp; Watermark Cleaner</h4><p>Client-side Unicode forensics (U+200B), sentence burstiness analysis, and 1-click text sanitization to strip hidden LLM fingerprints.</p></a>
-<a href="/ai-prompt-pii-scrubber-rehydrator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>AI Prompt PII Scrubber &amp; Rehydrator</h4><p>Client-side Zero-Trust DLP sanitizer for SSNs, API keys, and cards before ChatGPT/Claude. Prompt injection guard, PDF certificate &amp; 1-click reply rehydration.</p></a>
-<a href="/csprng-secret-key-entropy-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>CSPRNG Secret, API-Key & Shannon Entropy Auditor</h4><p>Hardware Web Crypto generator for passwords, Diceware passphrases, API/Hex/.env secrets, Shannon entropy auditing, and 2-of-2 XOR Split-Key.</p></a>
-</div>
-<div class="category-title">🍏 Health & Fitness</div>
-<div class="grid">
-<a href="/calories-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calories & BMI Calculator</h4><p>Calculate body mass index and daily calorie needs.</p></a>
-<a href="/ideal-weight-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Ideal Weight Calculator</h4><p>Find your perfect weight using Lorentz and Broca formulas.</p></a>
-<a href="/breath-hold-test-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Breath-Hold Test</h4><p>Check your lung capacity and endurance using Stange prompter online.</p></a>
-<a href="/bmr-tdee-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>BMR & TDEE Calculator</h4><p>Calculate basal metabolic rate and daily energy expenditure for your goals.</p></a>
-<a href="/life-expectancy-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Life Expectancy Calculator</h4><p>Analyze daily habits, stress levels, and biology to predict your lifespan timeline.</p></a>
-<a href="/training-volume-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Volume Analyzer</h4><p>Calculate personalized MEV/MRV volume indexes to protect your CNS and maximize muscle growth.</p></a>
-<a href="/advanced-macronutrient-somatotype-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Advanced Macronutrient Somatotype Calculator</h4><p>Custom imperial macro split based on genetic body types. Open calculation engine for full tracking of anabolic shifts.</p></a>
-<a href="/glycemic-load-insulin-matrix-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Glycemic Load &amp; Insulin Response</h4><p>Advanced metabolic audit of carbohydrate shifts. Calculate Net Carbs, clinical HOMA-IR metrics, and precise lipolysis blockade retention windows.</p></a>
-<a href="/caffeine-half-life-adenosine-matrix-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Caffeine Kinetics &amp; Adenosine</h4><p>Clinical pharmacokinetics simulator mapping stimulant half-life. Calculate liver CYP1A2 clearance, receptor tolerance, and exact CNS crash horizons.</p></a>
-<a href="/circadian-sleep-melatonin-cycle-matrix-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Circadian Sleep & Melatonin Matrix</h4><p>Clinical 90-minute ultradian sleep cycle auditor. Computes Dim Light Melatonin Onset (DLMO), caffeine curfew, SWS/REM architecture, social jetlag, and 24h protocol.</p></a>
-<a href="/adaptive-calorie-deficit-plateau-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Adaptive Calorie Deficit & Plateau Auditor</h4><p>Science-based weight loss planner: goal date with metabolic adaptation, zigzag calorie cycling, US Navy lean mass & macros, diet breaks, CSV & PDF.</p></a>
-<a href="/hydration-sweat-loss-electrolyte-auditor-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Hydration, Sweat Loss & Electrolyte Auditor</h4><p>Clinical ACSM hydration planner (fl oz & cups): sweat & sodium replacement, DIY isotonic drink recipe, 3-phase workout split, CSV & PDF.</p></a>
-</div>
-<div class="category-title">🧠 Psychology, Time & Digital Detox</div>
-<div class="grid">
-<a href="/doomscrolling-cost-lost-books-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Doomscrolling Cost & Lost Books Simulator</h4><p>Behavioral and financial screen-time auditor. Calculates waking years lost, unread books, scroll miles, context-switching focus tax, and 30-day PDF detox contract.</p></a>
-<a href="/burnout-index-real-hourly-wage-calculator-en/" class="card" onclick="showAdsClick(event, this.href)"><h4>Burnout Index & Real Hourly Wage Auditor</h4><p>Psychometric and financial work auditor: true hourly pay after commute and evening pings, Maslach (MBI-3D) score, unpaid work months, and PDF boundary protocol.</p></a>
-</div>
-</div>
-<!-- СЕГМЕНТ ES (LATAM) -->
-<div id="sec-es" class="lang-section">
-<div class="category-title">📊 Negocios y Finanzas</div>
-<div class="grid">
-<a href="/calculadora-roi/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de ROI</h4><p>Calcule el retorno de la inversión de sus campañas.</p></a>
-<a href="/conversor-divisas/" class="card" onclick="showAdsClick(event, this.href)"><h4>Conversor de Divisas</h4><p>Conversión de moneda instantánea a través de tasas cruzadas.</p></a>
-<a href="/calculadora-credito/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Crédito</h4><p>Simulador de préstamos, cuotas mensuales e intereses.</p></a>
-<a href="/calculadora-descuento/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Descuentos</h4><p>Encuentre el precio rebajado final y su ahorro neto.</p></a>
-<a href="/calculadora-porcentaje/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Porcentajes</h4><p>Encuentre fracciones, aumentos y valores porcentuales.</p></>
-<a href="/calculadora-propina/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Propinas</h4><p>Calcula rápido las propinas и divide la cuenta entre amigos.</p></a>
-<a href="/calculadora-inflacion/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Inflación</h4><p>Cálculo multidivisa de la depreciación del dinero y el poder adquisitivo.</p></a>
-<a href="/calculadora-interes-compuesto/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Interés Compuesto</h4><p>Simulación multidivisa del crecimiento de inversiones con capitalización y depósitos.</p></a>
-<a href="/calculadora-staking-cripto/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Staking Cripto</h4><p>Simulador avanzado para Bitcoin y 15 tokens top. Calcule interés compuesto, tendencias de precios e impuestos al instante.</p></a>
-<a href="/calculadora-costos-ia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Costos de IA</h4><p>Simulador todo en uno para presupuestos de IA. Calcule tokens de API GPT-4o/Claude, amortización de GPU y retorno de inversión.</p></a>
-<a href="/calculadora-entrenamiento-ia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Entrenamiento de IA</h4><p>Simulador profesional de cómputo para presupuestos de Fine-Tuning. Calcule eficiencia de LoRA/QLoRA y costos de clústeres GPU.</p></a>
-<a href="/calculadora-migracion-ia-local/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Migración a IA Local</h4><p>Cálculo de costo total de propiedad para servidores propios de IA. Evalúe CAPEX, impuestos de energía y amortización.</p></a>
-<a href="/loan-early-payoff-arbitrage-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor de Pago Anticipado de Crédito</h4><p>Auditor financiero: compara reducir plazo vs. cuota, pagos quincenales, arbitraje con inversión, punto de equilibrio de refinanciación, Excel (CSV) y PDF.</p></a>
-<a href="/solar-roi-battery-night-tariff-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor de Rentabilidad Solar y Baterías LiFePO4</h4><p>Calculadora solar y financiera: retorno con inflación eléctrica, arbitraje tarifa nocturna, verano/invierno, respaldo ante apagones, Excel (CSV) y PDF.</p></a>
-<a href="/cloud-vs-vps-egress-tco-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor FinOps de Nube vs. VPS y Serverless</h4><p>Calculadora TCO a 1–5 años: tarifas personalizadas, impuesto oculto de tráfico Egress y NAT, picos de carga 5x/10x, horas DevOps, Excel (CSV) y PDF.</p></a>
-<a href="/local-llm-vram-kv-cache-speed-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor de VRAM, KV-Cache y Velocidad de LLM Locales</h4><p>Calculadora de ingeniería VRAM: pesos GGUF/EXL2, KV-Cache de contexto, soporte MoE, Tokens/s, comandos Ollama/llama.cpp, CSV y PDF.</p></a>
-</div>
-<div class="category-title">🌐 Marketing y SEO</div>
-<div class="grid">
-<a href="/generador-utm/" class="card" onclick="showAdsClick(event, this.href)"><h4>Generador de Enlaces UTM</h4><p>Cree enlaces rastreados para análisis de tráfico web.</p></a>
-<a href="/analizador-seo/" class="card" onclick="showAdsClick(event, this.href)"><h4>Analizador de Palabras Clave</h4><p>Auditoría SEO de repetición de palabras en textos.</p></a>
-<a href="/generador-qr/" class="card" onclick="showAdsClick(event, this.href)"><h4>Generador de Códigos QR</h4><p>Cree códigos QR estáticos permanentes gratis.</p></a>
-<a href="/generador-schema/" class="card" onclick="showAdsClick(event, this.href)"><h4>Generador de Schema.org</h4><p>Constructor interactivo de datos estructurados JSON-LD con validación en vivo.</p></a>
-<a href="/calculadora-peso-semantico/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora Semántica TF-IDF</h4><p>Analizador profesional de densidad de texto y palabras clave LSI. Evalúe la huella de IA y riesgos de Google SpamBrain.</p></a>
-<a href="/calculadora-perdidas-velocidad-web/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Pérdidas por Velocidad Web</h4><p>Auditoría del impacto de Core Web Vitals en la conversión. Calcule el desperdicio de inversión en Google/Meta Ads.</p></a>
-<a href="/calculadora-densidad-palabras-clave-spambrain/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Densidad y SpamBrain</h4><p>Auditoría profesional de sobreoptimización de contenidos. Análisis de densidad de tokens textuales y simulación de riesgos de filtrado por IA.</p></a>
-<a href="/crawl-budget-indexation-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor de Crawl Budget e Indexación</h4><p>Simulador empresarial de Googlebot. Calcule la inflación de índice (Index Bloat), latencia TTFB, penalizaciones JS (WRS) y velocidad de rastreo.</p></a>
-<a href="/geo-ai-citation-auditor-snippet-builder-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor GEO y Generador de Citas IA</h4><p>Evalúa tus artículos para Google AI Overviews, ChatGPT Search y Perplexity, calcula tokens LLM y crea bloques de respuesta en 1 clic.</p></a>
-<a href="/backlink-toxicity-link-velocity-disavow-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor de Enlaces y Link Velocity (Disavow)</h4><p>SEO Off-Page empresarial: velocidad segura de enlaces, clasificador de anclas, plan de 30 días y generador disavow.txt para Search Console.</p></a>
-</div>
-<div class="category-title">📝 Texto y Sorteos</div>
-<div class="grid">
-<a href="/herramientas-texto/" class="card" onclick="showAdsClick(event, this.href)"><h4>Herramientas de Texto</h4><p>Cambie el registro de texto a mayúsculas o minúsculas.</p></a>
-<a href="/generador-contrasenas/" class="card" onclick="showAdsClick(event, this.href)"><h4>Generador de Contraseñas</h4><p>Cree claves aleatorias seguras y complejas al instante.</p></a>
-<a href="/generador-aleatorio/" class="card" onclick="showAdsClick(event, this.href)"><h4>Generador Aleatorio</h4><p>Genere números aleatorios únicos dentro de un rango.</p></a>
-<a href="/organizador-listas/" class="card" onclick="showAdsClick(event, this.href)"><h4>Organizador de Listas</h4><p>Mezcle líneas de texto o elija un ganador del sorteo.</p></a>
-<a href="/generador-nombres/" class="card" onclick="showAdsClick(event, this.href)"><h4>Generador de Nombres</h4><p>Cree nombres de usuario geniales y etiquetas de juegos.</p></a>
-<a href="/calculadora-fechas/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Fechas</h4><p>Cuente el número exacto de días entre fechas.</p></a>
-<a href="/calculadora-valor-tiempo/" class="card" onclick="showAdsClick(event, this.href)"><h4>Valor de tu Hora</h4><p>Analiza el valor económico real de tu tiempo. Descubre tu salario verdadero considerando las rutinas ocultas.</p></a>
-<a href="/ai-watermark-cleaner-entropy-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Detector de IA y Limpiador LLM</h4><p>Análisis forense Unicode (U+200B), cálculo de variabilidad Burstiness y saneamiento de texto en 1 clic para eliminar huellas de IA.</p></a>
-<a href="/ai-prompt-pii-scrubber-rehydrator-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Anonimizador de Prompts IA (PII)</h4><p>Limpieza DLP local de tarjetas, claves API y CURP/RFC/DNI antes de ChatGPT. Guardia contra inyecciones, certificado PDF y descifrador inverso.</p></a>
-<a href="/csprng-secret-key-entropy-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Generador CSPRNG de Claves y Auditor de Entropía</h4><p>Generador Web Crypto por hardware de contraseñas, frases Diceware, claves API/Hex/.env, auditoría de entropía Shannon y división XOR 2 de 2.</p></a>
-</div>
-<div class="category-title">🍏 Salud y Bienestar</div>
-<div class="grid">
-<a href="/calculadora-calorias/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Calorías e IMC</h4><p>Calcule el índice de masa corporal y el gasto calórico.</p></a>
-<a href="/calculadora-peso-ideal/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Peso Ideal</h4><p>Encuentra tu peso perfecto con las fórmulas de Lorentz y Broca.</p></a>
-<a href="/prueba-apnea/" class="card" onclick="showAdsClick(event, this.href)"><h4>Prueba de Apnea</h4><p>Evalúe su capacidad pulmonar y resistencia según el test de Stange online.</p></a>
-<a href="/calculadora-bmr-tdee/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora BMR y TDEE</h4><p>Calcule la tasa metabólica basal y el gasto energético diario según sus objetivos.</p></a>
-<a href="/calculadora-esperanza-vida/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora de Esperanza de Vida</h4><p>Analice hábitos, estrés y biología para predecir su cronología de longevidad.</p></a>
-<a href="/calculadora-volumen-entrenamiento/" class="card" onclick="showAdsClick(event, this.href)"><h4>Analizador de Volumen</h4><p>Calcule los índices personalizados MEV/MRV para proteger el SNC y maximizar el crecimiento muscular.</p></a>
-<a href="/calculadora-avanzada-macronutrientes-somatotipo/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calculadora Avanzada de Macronutrientes por Somatotipo</h4><p>Distribución de macros según tu tipo de cuerpo métrico. Metodología abierta para evaluar riesgos de catabolismo.</p></a>
-<a href="/calculadora-matriz-insulina-gl/" class="card" onclick="showAdsClick(event, this.href)"><h4>Carga Glucémica e Insulina</h4><p>Auditoría metabólica de bloqueos de lipólisis. Cálculo de carbohidratos netos, índices clínicos HOMA-IR y ventanas de recuperación celular GLUT-4.</p></a>
-<a href="/caffeine-half-life-adenosine-matrix-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Vida Media del Café y Adenosina</h4><p>Simulador farmacocinético de estimulantes. Cálculo del aclaramiento de enzimas CYP1A2, tolerancia de receptores, ventanas de enfoque máximo y crash del SNC.</p></a>
-<a href="/circadian-sleep-melatonin-cycle-matrix-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Matriz Circadiana de Sueño y Melatonina</h4><p>Auditor somnológico de ciclos ultradianos de 90 minutos. Calcula inicio de melatonina (DLMO), límite de cafeína, fases SWS/REM, jetlag social y protocolo 24h.</p></a>
-<a href="/adaptive-calorie-deficit-plateau-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor de Déficit Calórico y Adaptación</h4><p>Calculadora científica para bajar de peso: fecha meta con adaptación metabólica, dieta zigzag, masa magra y macros, pausas metabólicas, CSV y PDF.</p></a>
-<a href="/hydration-sweat-loss-electrolyte-auditor-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Auditor de Hidratación, Sudor y Electrolitos</h4><p>Protocolo clínico ACSM: ingesta diaria de agua, pérdida de sudor y sodio, receta de isotónico casero, 3 fases deportivas, Excel (CSV) y PDF.</p></a>
-</div>
-<div class="category-title">🧠 Psicología, Tiempo y Détox Digital</div>
-<div class="grid">
-<a href="/doomscrolling-cost-lost-books-calculator-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Costo del Doomscrolling y Libros Perdidos</h4><p>Auditor conductual y financiero de tiempo de pantalla. Calcula años de vida consciente perdidos, libros no leídos, km deslizados y contrato PDF de détox digital.</p></a>
-<a href="/burnout-index-real-hourly-wage-calculator-es/" class="card" onclick="showAdsClick(event, this.href)"><h4>Índice de Burnout y Tarifa Real por Hora</h4><p>Auditor psicométrico y financiero del trabajo: tarifa real tras transporte y chats nocturnos, escala de Maslach (MBI-3D), meses gratis y protocolo PDF.</p></a>
-</div>
-</div>
-<!-- СЕГМЕНТ DE (DEUTSCHLAND) -->
-<div id="sec-de" class="lang-section">
-<div class="category-title">📊 Finanzen & Unternehmen</div>
-<div class="grid">
-<a href="/roi-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>ROI-Rechner</h4><p>Messen Sie die Rendite Ihrer Marketing-Investitionen.</p></a>
-<a href="/currency-converter-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Währungsrechner</h4><p>Sofortiger Geldumtausch zu aktuellen Cross-Kursen.</p></a>
-<a href="/credit-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Kreditrechner</h4><p>Berechnen Sie monatliche Raten, Zinsen und Gesamtkosten.</p></a>
-<a href="/discount-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Rabattrechner</h4><p>Finden Sie den reduzierten Preis und Ihre reine Ersparnis.</p></a>
-<a href="/percent-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Prozentrechner</h4><p>Prozentwert einer Zahl finden oder Prozente addieren.</p></a>
-<a href="/tip-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Trinkgeldrechner</h4><p>Trinkgeld schnell berechnen und die Rechnung aufteilen.</p></a>
-<a href="/inflation-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Inflationsrechner</h4><p>Multiwährungsberechnung von Geldentwertung und Kaufkraftverlust.</p></a>
-<a href="/compound-interest-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Zinseszinsrechner</h4><p>Multiwährungssimulation des Anlagewachstums mit Kapitalisierung und Sparraten.</p></a>
-<a href="/crypto-staking-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Krypto-Staking-Rechner</h4><p>Erweiterter Simulator für Bitcoin und 15 Top-Token. Berechnen Sie Zinseszins, Preistrends und Steuern sofort.</p></a>
-<a href="/universal-ai-cost-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>All-in-One KI-Kostenrechner</h4><p>Interaktiver Simulator für neuronale Netzwerke. Berechnen Sie API-Token-Gebühren für GPT-4o/Claude, GPU-Amortisation und ROI.</p></a>
-<a href="/universal-ai-training-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>KI-Trainingskosten & Fine-Tuning Rechner</h4><p>Professioneller Rechensicherheits-Simulator für LLM-Optimierung. Schätzen Sie die LoRA/QLoRA-Effizienz und GPU-Clusterlast.</p></a>
-<a href="/universal-ki-migration-rechner-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Universal-KI-Migration-Rechner-DE</h4><p>TCO-Simulator für den Verzicht auf Cloud-APIs. Berechnen Sie Investitionsausgaben für Hardware, Strom und ROI.</p></a>
-<a href="/loan-early-payoff-arbitrage-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Sondertilgungs- & Zins-Arbitrage-Rechner</h4><p>Finanz-Auditor für Baufinanzierung & Kredit: Laufzeit vs. Rate, 14-Tage-Hack, Tagesgeld-Arbitrage, Umschuldungs-Break-Even, Excel (CSV) und PDF-Tilgungsplan.</p></a>
-<a href="/solar-roi-battery-night-tariff-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Photovoltaik-ROI & LiFePO4-Speicher-Rechner</h4><p>PV- & Speicher-Auditor: Amortisation mit Strompreissteigerung, Nachttarif-Arbitrage, Sommer/Winter-Ertrag, Notstrom-Autarkie, Excel (CSV) und PDF-Bericht.</p></a>
-<a href="/cloud-vs-vps-egress-tco-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Cloud vs. VPS Egress & Serverless TCO-Rechner</h4><p>FinOps-Infrastruktur-Auditor (1–5 J.): eigene Tarife, B2B/MwSt-Option, Egress- & NAT-Kosten, 5x/10x Traffic-Spike, DevOps-Stunden, CSV und PDF.</p></a>
-<a href="/local-llm-vram-kv-cache-speed-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Lokaler LLM VRAM-, KV-Cache- & Speed-Rechner</h4><p>Engineering-VRAM-Rechner: GGUF/EXL2-Gewichte, GQA-Kontext-KV-Cache, MoE-Tokens/s, Ollama/llama.cpp-Flags, CSV und PDF.</p></a>
-</div>
-<div class="category-title">🌐 Marketing & SEO</div>
-<div class="grid">
-<a href="/utm-generator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>UTM-Generator</h4><p>Erstellen Sie Tracking-Links für Kampagnenanalysen.</p></a>
-<a href="/seo-keyword-density-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>SEO-Textanalyse</h4><p>Prüfen Sie die Keyword-Dichte und Wortfrequenzen.</p></a>
-<a href="/qr-generator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>QR-Code-Generator</h4><p>Statische QR-Codes für Links ohne Anmeldung erstellen.</p></a>
-<a href="/schema-generator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Schema.org Generator</h4><p>Interaktiver JSON-LD-Strukturdaten-Builder mit Live-Code-Validierung.</p></a>
-<a href="/universal-seo-gewicht-rechner-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Universal-SEO-Gewichtsrechner-DE</h4><p>Professioneller TF-IDF Textdichte- und LSI-Analysator. Schätzen Sie den KI-Footprint und Risiken von Google SpamBrain.</p></a>
-<a href="/universal-cwv-konversionsverlust-rechner-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Universal-CWV-Konversionsverlust-Rechner-DE</h4><p>TCO-Simulator für Umsatzverluste durch langsame Ladezeiten. Berechnen Sie bezahltes Anzeigenbudget-Burn und ROI.</p></a>
-<a href="/universal-seo-keyword-dichte-rechner-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Universal-SEO-Keyword-Dichte-Rechner-DE</h4><p>Professionelle Überprüfung von Überoptimierung und Einhaltung des Zipfschen Gesetzes. Analysieren Sie TF-IDF Wortdichte und Google SpamBrain Risiken.</p></a>
-<a href="/crawl-budget-indexation-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Crawl-Budget &amp; Index-Bloat Auditor</h4><p>Enterprise Googlebot-Simulator. Berechnen Sie Index-Aufblähung, TTFB-Serverlatenz, WRS-JavaScript-Strafen und komplette Recrawl-Zyklen.</p></a>
-<a href="/geo-ai-citation-auditor-snippet-builder-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>GEO Zitier-Auditor &amp; Snippet-Builder</h4><p>Prüfen Sie Texte für Google AI Overviews, ChatGPT Search &amp; Perplexity, berechnen Sie LLM-Tokens und erstellen Sie KI-Snippets mit 1 Klick.</p></a>
-<a href="/backlink-toxicity-link-velocity-disavow-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Backlink-Toxizität &amp; Link Velocity Auditor</h4><p>Enterprise Off-Page SEO: sichere Link-Quote, Anker-Klassifikator, Link-Equity-Verlust-Check, 30-Tage-Plan &amp; disavow.txt-Generator.</p></a>
-</div>
-<div class="category-title">📝 Text & Zufall</div>
-<div class="grid">
-<a href="/text-tools-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Text-Tools</h4><p>Groß- und Kleinschreibung von Textzeilen ändern.</p></a>
-<a href="/password-generator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Passwort-Generator</h4><p>Sichere, komplexe und zufällige Passwörter erstellen.</p></a>
-<a href="/random-generator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Zufallsgenerator</h4><p>Generieren Sie Zufallszahlen im gewünschten Bereich.</p></a>
-<a href="/list-randomizer-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Listen-Randomizer</h4><p>Textzeilen mischen oder Gewinnspiel-Gewinner ziehen.</p></a>
-<a href="/nickname-generator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Spitznamen-Generator</h4><p>Coole Gamertags im Zocker- oder Fantasy-Stil erstellen.</p></a>
-<a href="/date-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Datumsrechner</h4><p>Genaue Anzahl der Tage zwischen zwei Daten zählen.</p></a>
-<a href="/life-hour-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Wert Ihrer Lebensstunde</h4><p>Analysieren Sie den realen wirtschaftlichen Wert Ihrer Zeit. Finden Sie Ihren wahren Lohn unter Berücksichtigung von Routinen.</p></a>
-<a href="/ai-watermark-cleaner-entropy-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>KI-Detektor &amp; Wasserzeichen-Cleaner</h4><p>Lokale Unicode-Forensik (U+200B), Satz-Burstiness-Analyse und 1-Klick-Textbereinigung zur Entfernung versteckter KI-Spuren.</p></a>
-<a href="/ai-prompt-pii-scrubber-rehydrator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>KI-Prompt PII-Anonymisierer (DSGVO)</h4><p>Lokaler DLP-Filter für IBAN, Steuer-IDs, Karten &amp; API-Keys vor ChatGPT. Prompt-Injection-Schutz, PDF-Zertifikat &amp; Antwort-Entschlüsseler.</p></a>
-<a href="/csprng-secret-key-entropy-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>CSPRNG Schlüssel-, Diceware- & Entropie-Auditor</h4><p>Hardware Web Crypto Generator für Passwörter, Diceware-Passphrasen, API/Hex/.env-Keys, Shannon-Entropie-Audit und 2-aus-2 XOR Split-Key.</p></a>
-</div>
-<div class="category-title">🍏 Gesundheit</div>
-<div class="grid">
-<a href="/calories-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Kalorien & BMI Rechner</h4><p>Body-Mass-Index und täglichen Kalorienbedarf berechnen.</p></a>
-<a href="/ideal-weight-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Idealgewicht Rechner</h4><p>Berechnen Sie Ihr perfektes Gewicht mit den Formeln von Lorentz und Broca.</p></a>
-<a href="/breath-hold-test-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Atemanhaltetest</h4><p>Überprüfen Sie Ihr Lungenvolumen und Ihre Atemausdauer nach dem Stange-Test online.</p></a>
-<a href="/bmr-tdee-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>BMR & TDEE Rechner</h4><p>Berechnen Sie den Grundumsatz und den täglichen Energiebedarf für Ihre Fitnessziele.</p></a>
-<a href="/life-expectancy-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Lebenserwartung</h4><p>Analysieren Sie Ihre Gewohnheiten, Stresslevel und Lebensstil-Metriken.</p></a>
-<a href="/training-volume-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Volumen-Analysator</h4><p>Berechnen Sie MEV/MRV-Indizes, um das ZNS zu schützen und das Muskelwachstum zu maximieren.</p></a>
-<a href="/universal-somatotyp-makronaehrstoff-rechner-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Universal-Somatotyp-Makronaehrstoff-Rechner-DE</h4><p>Erweiterte Makronährstoffverteilung mit offenen KI-Berechnungsformeln. Schutz vor Muskelkatabolismus.</p></a>
-<a href="/glycemic-load-insulin-matrix-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Glykämische Last &amp; Insulinreaktion</h4><p>Stoffwechsel-Audit für verdeckte Lipolyse-Blockaden. Berechnung von Netto-Kohlenhydraten, HOMA-IR-Werten und genauen Fettverbrennungs-Fenstern.</p></a>
-<a href="/caffeine-half-life-adenosine-matrix-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Koffein-Halbwertszeit &amp; Adenosin</h4><p>Online-Rechner für Koffein-Pharmakokinetik. Berechnen Sie den CYP1A2-Enzym-Clearance, Rezeptor-Up-Regulation und exakte Leistungsabfall-Fenster.</p></a>
-<a href="/circadian-sleep-melatonin-cycle-matrix-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Zirkadiane Schlaf- & Melatonin-Matrix</h4><p>Klinischer 90-Minuten-Schlafzyklen-Auditor. Berechnet Melatonin-Beginn (DLMO), Koffein-Sperrzeit, Tiefschlaf-/REM-Architektur, Social Jetlag und 24h-Protokoll.</p></a>
-<a href="/adaptive-calorie-deficit-plateau-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Kaloriendefizit- & Stoffwechsel-Rechner</h4><p>Wissenschaftlicher Abnehmplaner: Wunschgewicht-Datum mit Stoffwechsel-Anpassung, Zickzack-Diät, US-Navy-Magermasse, Diet Breaks, CSV und PDF.</p></a>
-<a href="/hydration-sweat-loss-electrolyte-auditor-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Wasserbedarf-, Schweiß- & Elektrolyt-Rechner</h4><p>Klinischer Trinkplan nach ACSM & DGE: täglicher Wasserbedarf, Schweiß- & Natriumverlust, DIY-Isotonik-Rezept, 3 Sportphasen, CSV und PDF.</p></a>
-</div>
-<div class="category-title">🧠 Psychologie, Zeit & Digital Detox</div>
-<div class="grid">
-<a href="/doomscrolling-cost-lost-books-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Doomscrolling-Kosten & Verlorene Bücher</h4><p>Verhaltens- und Finanz-Auditor für Bildschirmzeit. Berechnet verlorene wache Lebensjahre, ungelesene Bücher, Scroll-Kilometer und 30-Tage-PDF-Detox-Vertrag.</p></a>
-<a href="/burnout-index-real-hourly-wage-calculator-de/" class="card" onclick="showAdsClick(event, this.href)"><h4>Burnout-Index & Reale Stundenlohn-Rechner</h4><p>Psychometrischer & finanzieller Arbeits-Auditor: wahrer Stundenlohn nach Pendelzeit und Feierabend-Chats, Maslach-Skala (MBI-3D) und PDF-Protokoll.</p></a>
-</div>
-</div>
-<!-- СЕГМЕНТ ASIA (ENGLISH/ASIA) -->
-<div id="sec-asia" class="lang-section">
-<div class="category-title">📊 Finance & Utilities</div>
-<div class="grid">
-<a href="/roi-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>ROI Calculator</h4><p>Calculate marketing campaign return on investment.</p></a>
-<a href="/currency-converter-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Currency Converter</h4><p>Instant money conversion via fixed accurate cross rates.</p></a>
-<a href="/credit-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Loan Calculator</h4><p>Calculate monthly EMIs, total interest, and repayments.</p></a>
-<a href="/discount-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Discount Calculator</h4><p>Find reduced product price and your net cash savings.</p></a>
-<a href="/percent-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Percentage Calculator</h4><p>Find percentage of a number or add percent to value.</p></a>
-<a href="/tip-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Tip Calculator</h4><p>Quickly calculate tips and split the bill among friends across Asia.</p></a>
-<a href="/inflation-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Inflation Calculator</h4><p>Multi-currency calculation of money depreciation and buying power across Asia.</p></a>
-<a href="/compound-interest-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Compound Interest Calculator</h4><p>Multi-currency simulation of investment growth with monthly contributions across Asia.</p></a>
-<a href="/crypto-staking-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Crypto Staking Calculator</h4><p>Advanced simulator for Bitcoin and 15 tokens. Calculate compound interest, price trends, and regional taxes instantly.</p></a>
-<a href="/universal-ai-cost-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>All-in-One AI Cost Calculator</h4><p>Interactive estimator for neural network overhead. Calculate API token fees across regional currencies, GPU payback periods, and ROI.</p></a>
-<a href="/ai-training-cost-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>AI Training & Fine-Tuning Calculator</h4><p>Professional compute budget simulator for LLM optimization. Estimate LoRA/QLoRA efficiency across regional Asia-Pacific currencies.</p></a>
-<a href="/cloud-api-to-local-llm-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Cloud API to Local LLM Calculator</h4><p>Regional TCO simulator for self-hosted private hardware. Compare regional utility footprint and payback horizons.</p></a>
-<a href="/loan-early-payoff-arbitrage-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Loan Early Payoff & Arbitrage Auditor</h4><p>Institutional payoff simulator: tenure vs. EMI battle, bi-weekly acceleration, fixed-deposit arbitrage, refinancing break-even, Excel (CSV) and PDF export.</p></a>
-<a href="/solar-roi-battery-night-tariff-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Solar ROI & LiFePO4 Battery Auditor</h4><p>Multi-currency solar calculator (SGD, INR, PHP, MYR, USD): payback with tariff escalation, TOU battery arbitrage, outage backup, Excel (CSV) and PDF.</p></a>
-<a href="/cloud-vs-vps-egress-tco-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Cloud vs. VPS Egress & Serverless TCO Auditor</h4><p>Multi-currency FinOps calculator (USD, SGD, INR, PHP, MYR): 1–5 yr TCO, APAC egress & NAT tax, 5x/10x spike stress test, DevOps hours, CSV & PDF.</p></a>
-<a href="/local-llm-vram-kv-cache-speed-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Local LLM VRAM, KV-Cache & Speed Auditor</h4><p>Engineering VRAM calculator for Qwen/DeepSeek/Llama: model weights, GQA KV-Cache, MoE tokens/sec, Ollama/llama.cpp flags, CSV & PDF.</p></a>
-</div>
-<div class="category-title">🌐 Marketing & Optimization</div>
-<div class="grid">
-<a href="/utm-generator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>UTM Link Builder</h4><p>Create tracked URLs for analytical campaign campaigns.</p></a>
-<a href="/seo-keyword-density-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>SEO Text Analyzer</h4><p>Audit word repetitions and keyword density percentage.</p></a>
-<a href="/qr-generator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>QR Code Generator</h4><p>Generate permanent static QR codes for links or texts.</p></a>
-<a href="/schema-generator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Schema.org Generator</h4><p>Interactive JSON-LD structured data builder with live code validation across Asia.</p></a>
-<a href="/seo-semantic-weight-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>TF-IDF Semantic Analyzer</h4><p>Professional text density and LSI keyword tracker. Map regional content optimization metrics across Asia-Pacific hubs.</p></a>
-<a href="/core-web-vitals-leak-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Core Web Vitals Conversion Leak Calculator</h4><p>Analyze page speed revenue drops across APAC. Estimate ad budget burn and traffic leaks inside regional markets.</p></a>
-<a href="/seo-keyword-density-spambrain-detector-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Asia SEO Keyword Density &amp; SpamBrain</h4><p>APAC keyword optimization &amp; Zipf's Law audit matrix. Maps keyword density anomalies and evaluates Google Core AI filtering vulnerabilities.</p></a>
-<a href="/crawl-budget-indexation-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Crawl Budget &amp; Index Auditor</h4><p>Enterprise Googlebot throughput simulator for APAC hubs. Calculate indexation bloat, TTFB latency, WRS rendering penalties, and recrawl velocity.</p></a>
-<a href="/geo-ai-citation-auditor-snippet-builder-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC GEO Auditor &amp; Snippet Builder</h4><p>Optimize articles for Google AI Overviews, ChatGPT Search, and Perplexity, measure fact density, and generate AI citation magnets.</p></a>
-<a href="/backlink-toxicity-link-velocity-disavow-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Backlink Toxicity &amp; Velocity Auditor</h4><p>Enterprise Off-Page SEO: safe link pace, anchor classifier, equity loss simulator, 30-day link brief &amp; 1-click disavow.txt generator.</p></a>
-</div>
-<div class="category-title">📝 Core Randomizers & Text</div>
-<div class="grid">
-<a href="/text-tools-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Text Case Converter</h4><p>Change formatting case register to upper, lower, sentence.</p></a>
-<a href="/password-generator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Password Generator</h4><p>Generate secure, complex random strings instantly.</p></a>
-<a href="/random-generator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Random Number Generator</h4><p>Pick single or multiple lucky draw numbers in range.</p></a>
-<a href="/list-randomizer-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>List Randomizer</h4><p>Shuffle names or pull a sweepstakes lucky draw winner.</p></a>
-<a href="/nickname-generator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Nickname Generator</h4><p>Generate catchy gamer tags for PUBG or Free Fire.</p></a>
-<a href="/date-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Date Calculator</h4><p>Count exact time duration and days between calendar dates.</p></a>
-<a href="/life-hour-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Value of Your Hour</h4><p>Analyze the real economic worth of your personal time. Discover your true wage by factoring in hidden Asian market routines.</p></a>
-<a href="/ai-watermark-cleaner-entropy-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC AI Detector &amp; Cleaner</h4><p>Client-side Unicode byte forensics (U+200B), burstiness variance scoring, and 1-click text sanitization for APAC content creators.</p></a>
-<a href="/ai-prompt-pii-scrubber-rehydrator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC AI Prompt PII Scrubber</h4><p>Client-side PDPA/DLP sanitizer for NRIC/Aadhaar/PAN IDs, API keys, and cards. Prompt injection guard, PDF certificate &amp; 1-click reply rehydration.</p></a>
-<a href="/csprng-secret-key-entropy-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC CSPRNG Secret & Shannon Entropy Auditor</h4><p>Hardware Web Crypto generator for passwords, Diceware passphrases, API/Hex/.env secrets, Shannon entropy auditing, and 2-of-2 XOR Split-Key.</p></a>
-</div>
-<div class="category-title">🍏 Health</div>
-<div class="grid">
-<a href="/calories-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Calories & BMI Calculator</h4><p>Measure body mass index and basic daily calorie needs.</p></a>
-<a href="/ideal-weight-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Ideal Weight Calculator</h4><p>Find your perfect weight using Lorentz and Broca formulas.</p></a>
-<a href="/breath-hold-test-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Breath-Hold Test</h4><p>Check your lung capacity and endurance using Stange prompter online across Asia.</p></a>
-<a href="/bmr-tdee-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>BMR & TDEE Calculator</h4><p>Calculate basal metabolic rate and daily energy expenditure across Asia.</p></a>
-<a href="/life-expectancy-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Longevity Predictor</h4><p>Analyze daily habits, stress levels, and lifestyle metrics online instantly.</p></a>
-<a href="/training-volume-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Volume Analyzer</h4><p>Calculate personalized MEV/MRV volume indexes to protect your CNS and optimize muscle growth.</p></a>
-<a href="/advanced-macronutrient-somatotype-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>Advanced Macronutrient Somatotype Calculator</h4><p>Custom metric macro split for APAC regional markets. Open computation logs for verified metabolic audits.</p></a>
-<a href="/glycemic-load-insulin-matrix-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Glycemic &amp; Insulin Matrix</h4><p>Regional metabolic simulator for active carb shifts. Track precise Net Carbs, HOMA-IR resistance baselines, and post-training GLUT-4 depots.</p></a>
-<a href="/caffeine-half-life-adenosine-matrix-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Caffeine &amp; Adenosine Matrix</h4><p>Pharmacokinetic simulator for stimulant half-life. Track liver CYP1A2 clearance vectors, receptor up-regulation, and precise cognitive productivity loops.</p></a>
-<a href="/circadian-sleep-melatonin-cycle-matrix-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Circadian Sleep & Melatonin Matrix</h4><p>Clinical 90-minute ultradian sleep cycle auditor. Computes Dim Light Melatonin Onset (DLMO), caffeine curfew, SWS/REM architecture, social jetlag, and 24h schedule.</p></a>
-<a href="/adaptive-calorie-deficit-plateau-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Adaptive Calorie Deficit Auditor</h4><p>Weight loss planner with WHO Asia-Pacific BMI (23.0), metabolic plateau modeling, zigzag calorie cycling, lean mass macros, Excel (CSV) & PDF.</p></a>
-<a href="/hydration-sweat-loss-electrolyte-auditor-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Hydration, Sweat Loss & Electrolyte Auditor</h4><p>Tropical climate ACSM hydration planner: sweat & sodium loss in high humidity, DIY isotonic recipe, 3-phase workout schedule, CSV & PDF.</p></a>
-</div>
-<div class="category-title">🧠 Psychology, Time & Digital Detox</div>
-<div class="grid">
-<a href="/doomscrolling-cost-lost-books-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Doomscrolling & Lost Books Simulator</h4><p>Behavioral and financial screen-time auditor. Calculates waking years lost, unread books, scroll kilometers, focus tax, and 30-day PDF digital detox contract.</p></a>
-<a href="/burnout-index-real-hourly-wage-calculator-asia/" class="card" onclick="showAdsClick(event, this.href)"><h4>APAC Burnout Index & Real Hourly Wage Auditor</h4><p>Psychometric and financial work auditor: true hourly pay after commute and evening chats, Maslach (MBI-3D) score, unpaid work months, and PDF protocol.</p></a>
-</div>
-</div>
+    
+  </main>
 
-</div> <!-- Конец контейнера -->
-
-<div class="footer">&copy; 2026 IMPERIA Web Tools System. All rights reserved. Professional Web Utilities.</div>
+  <footer>
+    <div><strong>IMPERIA Hub</strong> — Независимая библиотека бесплатных вычислительных инструментов (50+ утилит).</div>
+    <div>Все расчёты выполняются локально на вашем устройстве • <a href="https://github.com" target="_blank">GitHub Проекта</a></div>
+  </footer>
+</div>
 
 <script>
-const translations = {
-ru: { t: "Бесплатные онлайн-инструменты", s: "Быстрые веб-калькуляторы и утилиты на каждый день без регистрации. Все вычисления приватны." },
-en: { t: "Free Online Web Tools", s: "Fast web calculators and daily utilities without registration. All processing is 100% private." },
-es: { t: "Herramientas Online Gratuitas", s: "Calculadoras web rápidas y utilidades diarias sin registro. Todo el procesamiento es privado." },
-de: { t: "Kostenlose Online-Webtools", s: "Schnelle Webrechner und tägliche Dienstprogramme ohne Registrierung. Alle Berechnungen sind privat." },
-asia: { t: "Best Free Web Utilities Asia", s: "Fast online campaign calculators and lucky draw tools for Asian regions. Free and private." }
-};
-
-function setLang(lang, e) {
-  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
-  if(e && e.target) {
-    e.target.classList.add('active');
-  }
-  document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active'));
-  document.getElementById('sec-' + lang).classList.add('active');
-  document.getElementById('mainTitle').innerText = translations[lang].t;
-  document.getElementById('mainSub').innerText = translations[lang].s;
-  updatePwaBannerLang(lang);
-  updateFooterLang(lang);
-  const sInput = document.getElementById('hub-search-input');
-  if (sInput) { sInput.value = ''; sInput.placeholder = searchPlaceholders[lang] || searchPlaceholders.en; filterHubCards(); }
-}
-  
-// ИМПЕРСКИЙ ЗАЩИТНЫЙ МОДУЛЬ 2026 — БЕЗОПАСНОСТЬ И МАКСИМАЛЬНЫЙ ROI
-window.lastAdShowTime = 0;
-
-function showAdsFunc() {
-  // 1. Проверка на ботов: если это автоматический скрапер или бот-шпион — выходим
-  if (navigator.webdriver || !navigator.userAgent || navigator.userAgent.includes("Speed Insights") || navigator.userAgent.includes("Lighthouse")) {
-    return false;
-  }
-
-  // 2. Защита от бана (Флуд-контроль): показываем рекламу не чаще 1 раза в минуту для одного человека
-  const currentTime = Date.now();
-  if (currentTime - window.lastAdShowTime < 60000) {
-    return false;
-  }
-
-  const c = document.getElementById('ads');
-  if (!c) return false;
-
-  if (!window.adScriptLoaded) {
-    window.atOptions = {
-      'key': 'e8c895e6c70ade8e4ef4a72354f42e97',
-      'format': 'iframe',
-      'height': 90,
-      'width': 728,
-      'params': {}
-    };
-    try {
-      var s = document.createElement('script');
-      s.type = 'text/javascript';
-      s.async = true;
-      s.src = ['https://', 'bagelstoppage.', 'com/', 'e8c895e6c70ade8e4ef4a72354f42e97/', 'invoke.js'].join('');
-      c.appendChild(s);
-      window.adScriptLoaded = true;
-      window.lastAdShowTime = currentTime; // Фиксируем время успешного показа
-    } catch (err) {
-      console.log("AdBlock detected or script error countered safely.");
-      return false;
-    }
-  }
-  c.style.display = 'block';
+function showAdsClick(e, href) {
   return true;
 }
 
-function showAdsClick(e, href) {
-  // Если это клик с зажатым Ctrl или колесиком мыши (открытие в новой вкладке) — не ломаем навигацию
-  if (e.metaKey || e.ctrlKey || e.button === 1) {
-    return;
-  }
-
-  e.preventDefault();
-  
-  // Запускаем рекламу. Функция вернет true, если показ безопасен и уместен
-  const adTriggered = showAdsFunc();
-
-  // Если реклама показана — делаем микро-паузу в 150мс для фиксации клика. Если заблокирована/бот — пускаем мгновенно!
-  const delay = adTriggered ? 150 : 0;
-  
-      setTimeout(() => {
-      window.open(href, '_blank', 'noopener');
-    }, delay);
-}
-  
-</script>
-<script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('/sw.js');
+function filterCards() {
+  const q = (document.getElementById('hub-search').value || '').toLowerCase().trim();
+  const grids = document.querySelectorAll('#catalog-root .grid');
+  grids.forEach(grid => {
+    let visibleCount = 0;
+    const cards = grid.querySelectorAll('.card');
+    cards.forEach(card => {
+      const txt = card.innerText.toLowerCase();
+      const match = !q || txt.includes(q);
+      card.style.display = match ? 'block' : 'none';
+      if (match) visibleCount++;
     });
-  }
-
-  let deferredPrompt;
-  const pwaTranslations = {
-    ru: { title: "Установите IMPERIA Hub на смартфон", desc: "Все калькуляторы в 1 клик и работа без интернета", btn: "📲 Скачать приложение", ios: "В браузере нажмите «Поделиться» (или ⋮) → «Добавить на главный экран»" },
-    en: { title: "Install IMPERIA Hub Mobile App", desc: "Instant 1-tap access to tools & offline mode", btn: "📲 Install App", ios: "Tap browser menu (⋮ or Share) → 'Add to Home Screen'" },
-    es: { title: "Instala la App IMPERIA Hub", desc: "Acceso en 1 clic a herramientas y modo sin conexión", btn: "📲 Instalar App", ios: "Toca el menú del navegador (⋮ o Compartir) → 'Añadir a pantalla de inicio'" },
-    de: { title: "IMPERIA Hub als App installieren", desc: " Rechner mit 1 Klick & Offline-Modus nutzen", btn: "📲 App installieren", ios: "Browser-Menü (⋮ oder Teilen) → 'Zum Startbildschirm hinzufügen'" },
-    asia: { title: "Install IMPERIA Hub Mobile App", desc: "Instant 1-tap access to tools & offline mode", btn: "📲 Install App", ios: "Tap browser menu (⋮ or Share) → 'Add to Home Screen'" }
-  };
-
-  if (window.matchMedia('(display-mode: standalone)').matches) {
-    const b = document.getElementById('pwa-install-banner');
-    if (b) b.style.display = 'none';
-  }
-
-  window.addEventListener('beforeinstallprompt', (e) => {
-    e.preventDefault();
-    deferredPrompt = e;
-  });
-
-  function updatePwaBannerLang(lang) {
-    const t = pwaTranslations[lang] || pwaTranslations.en;
-    if (document.getElementById('pwa-title')) document.getElementById('pwa-title').innerText = t.title;
-    if (document.getElementById('pwa-desc')) document.getElementById('pwa-desc').innerText = t.desc;
-    if (document.getElementById('pwa-install-btn')) document.getElementById('pwa-install-btn').innerText = t.btn;
-  }
-
-  function triggerPwaInstall() {
-    if (deferredPrompt) {
-      deferredPrompt.prompt();
-      deferredPrompt.userChoice.then(() => { deferredPrompt = null; });
-    } else {
-      const activeLang = document.querySelector('.lang-btn.active')?.innerText.toLowerCase() || 'ru';
-      const t = pwaTranslations[activeLang] || pwaTranslations.ru;
-      alert(t.ios);
+    const prevTitle = grid.previousElementSibling;
+    if (prevTitle && prevTitle.classList.contains('category-title')) {
+      prevTitle.style.display = visibleCount > 0 ? 'block' : 'none';
     }
-  }
-
-  const searchPlaceholders = {
-    ru: "🔍 Быстрый поиск по калькуляторам (например: ИИ, кредит, SEO, кофе)...",
-    en: "🔍 Instant search across tools (e.g., AI, ROI, SEO, sleep, crypto)...",
-    es: "🔍 Búsqueda rápida en herramientas (ej. IA, crédito, SEO, café)...",
-    de: "🔍 Schnellsuche in Rechnern (z. B. KI, Kredit, SEO, Kaffee)...",
-    asia: "🔍 Instant search across tools (e.g., AI, ROI, SEO, sleep, crypto)..."
-  };
-
-  function filterHubCards() {
-    const input = document.getElementById('hub-search-input');
-    if (!input) return;
-    const query = input.value.toLowerCase().trim();
-    const activeSec = document.querySelector('.lang-section.active');
-    if (!activeSec) return;
-
-    activeSec.querySelectorAll('.card').forEach(card => {
-      const text = card.innerText.toLowerCase();
-      card.style.display = text.includes(query) ? '' : 'none';
-    });
-
-    activeSec.querySelectorAll('.grid').forEach(grid => {
-      const visibleCards = Array.from(grid.querySelectorAll('.card')).filter(c => c.style.display !== 'none');
-      const title = grid.previousElementSibling;
-      if (title && title.classList.contains('category-title')) {
-        title.style.display = visibleCards.length > 0 ? '' : 'none';
-      }
-      grid.style.display = visibleCards.length > 0 ? '' : 'none';
-    });
-  }
-
-const footerTranslations = {
-  ru: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">О платформе IMPERIA Hub — бесплатные онлайн-калькуляторы и инженерные аудиторы</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> — это независимая мультиязычная библиотека из более чем 46 специализированных веб-инструментов для СНГ, США, Латинской Америки, Европы и Азии в сферах личных финансов, ипотеки, солнечной энергетики, криптографии, IT-разработки, сомнологии, здоровья и психометрии.</p><p style="margin-bottom:0;">Все расчёты выполняются <strong>100% локально в браузере пользователя</strong> на чистом JavaScript: платформа не требует регистрации, не собирает персональные данные и позволяет бесплатно экспортировать графики в Excel (CSV) и печатать готовые отчёты в PDF.</p>`,
-  en: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">About IMPERIA Hub — Free Online Calculators &amp; Engineering Auditors</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> is an independent multi-language library of 46+ specialized web utilities for the US, LATAM, Europe, APAC, and CIS across personal finance, mortgage amortization, solar energy, cryptography, software engineering, sleep science, health, and psychometrics.</p><p style="margin-bottom:0;">All computations execute <strong>100% locally in your browser</strong> in pure JavaScript: zero sign-ups, zero personal data tracking, and instant export to Excel (CSV) and printable PDF reports.</p>`,
-  es: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">Sobre IMPERIA Hub — Más de Calculadoras y Auditores Financieros Gratuitos</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> es una biblioteca multilingüe independiente con más de 46 herramientas web especializadas para América Latina, EE. UU., Europa, Asia y CEI en finanzas personales, hipotecas, energía solar, criptografía, desarrollo IT, salud y psicometría.</p><p style="margin-bottom:0;">Todos los cálculos se ejecutan <strong>100% de forma local en tu navegador</strong>: sin registros, sin recopilación de datos personales y con exportación directa a Excel (CSV) y PDF.</p>`,
-  de: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">Über IMPERIA Hub — Über Kostenlose Online-Rechner &amp; Finanz-Auditoren</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> ist eine unabhängige mehrsprachige Plattform mit über 46 spezialisierten Web-Tools für DACH, USA, Lateinamerika, Asien und GUS in den Bereichen Finanzen, Baufinanzierung, Photovoltaik, Kryptografie, IT, Gesundheit und Psychometrie.</p><p style="margin-bottom:0;">Alle Berechnungen laufen <strong>100% lokal in Ihrem Browser</strong>: ohne Registrierung, ohne Datenspeicherung und mit direktem Excel- (CSV) und PDF-Export.</p>`,
-  asia: `<h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">About IMPERIA Hub — Free APAC Online Calculators &amp; Engineering Auditors</h2><p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> is an independent multi-language directory of 46+ specialized web tools for APAC, the US, Europe, LATAM, and CIS covering personal finance, mortgage prepayment, solar ROI, cryptography, IT, sleep science, and psychometrics.</p><p style="margin-bottom:0;">Every calculation runs <strong>100% locally in your browser</strong> in pure JavaScript: zero sign-ups, zero tracking, and one-click Excel (CSV) and PDF export.</p>`
-};
-
-function updateFooterLang(lang) {
-  const fEl = document.getElementById('hub-footer');
-  if (fEl) fEl.innerHTML = footerTranslations[lang] || footerTranslations.ru;
+    grid.style.display = visibleCount > 0 ? 'grid' : 'none';
+  });
 }
-
-const hubSearchEl = document.getElementById('hub-search-input');
-if (hubSearchEl) {
-  hubSearchEl.addEventListener('input', filterHubCards);
-  hubSearchEl.addEventListener('keyup', filterHubCards);
-}
-</script> 
-<footer id="hub-footer" style="max-width:1100px;margin:40px auto 20px;padding:24px;background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;color:#475569;font-size:13px;line-height:1.6;">
-  <h2 style="font-size:16px;color:#0f172a;margin-bottom:10px;">О платформе IMPERIA Hub — это бесплатные онлайн-калькуляторы и инженерные аудиторы</h2>
-  <p style="margin-bottom:10px;"><strong>IMPERIA Hub</strong> — это независимая мультиязычная библиотека из специализированных веб-инструментов для СНГ, США, Латинской Америки, Европы и Азии в сферах личных финансов, ипотеки, солнечной энергетики, криптографии, IT-разработки, сомнологии, здоровья и психометрии.</p>
-  <p style="margin-bottom:0;">Все расчёты выполняются <strong>100% локально в браузере пользователя</strong> на чистом JavaScript: платформа не требует регистрации, не собирает персональные данные и позволяет бесплатно экспортировать графики в Excel (CSV) и печатать готовые отчёты в PDF.</p>
-</footer>
+</script>
 </body>
 </html>
